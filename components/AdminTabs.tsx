@@ -53,6 +53,10 @@ const AdminTabs: FunctionComponent = () => {
           label: t('admin.users'),
           href: `/admin/users`,
         },
+        ...(userRole === "admin" ? [{
+          label: t('admin.emailCampaigns', 'حملات البريد'),
+          href: '/admin/email-campaigns',
+        }] : []),
         {
           label: t('admin.subscribers', 'المشتركين'),
           href: `/admin/subscribers`,
